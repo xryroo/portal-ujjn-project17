@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>@yield('title', 'Panel Admin') — Portal UJJN</title>
+  <title>@yield('title', 'Panel Admin') — Universitas Jarak Jauh Nusantara</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,15 +14,21 @@
       theme: {
         extend: {
           colors: {
-            primary: '#1E3A8A',
-            'primary-dark': '#05297A',
-            'primary-container': '#EFF0FF',
-            accent: '#0284C7',
-            'accent-soft': '#E7F2FF',
-            surface: '#F8FAFC',
-            'on-surface': '#0F172A',
-            'on-surface-variant': '#38485D',
-            'outline-variant': '#E1E1EF',
+            primary: '#6B1D2F',
+            'primary-dark': '#4F1322',
+            'primary-deep': '#2B0C14',
+            'primary-container': '#F7ECEF',
+            accent: '#C9973E',
+            'accent-light': '#D4A359',
+            'accent-dark': '#9C7125',
+            'accent-soft': '#FBF5E8',
+            'on-accent-soft': '#6E4E16',
+            'accent-border': '#E8D5B0',
+            surface: '#FAF7F2',
+            'surface-alt': '#F3ECE1',
+            'on-surface': '#1F181A',
+            'on-surface-variant': '#5C5154',
+            'outline-variant': '#E6DDD0',
           },
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', 'sans-serif'],
@@ -45,34 +51,34 @@
 </head>
 <body class="min-h-screen bg-surface text-on-surface font-sans antialiased flex flex-col">
   <!-- Header Admin -->
-  <header class="bg-primary text-white shadow-sm sticky top-0 z-40">
+  <header class="bg-primary-deep text-white shadow-sm sticky top-0 z-40 border-b border-accent/30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
         <a href="{{ route('admin.faqs.index') }}" class="flex items-center gap-2.5 min-w-0">
-          <div class="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0" aria-hidden="true">
+          <div class="w-9 h-9 rounded-lg bg-primary border border-accent-light/40 flex items-center justify-center shrink-0" aria-hidden="true">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M12 3L2 8L12 13L22 8L12 3Z" fill="#FFFFFF"></path>
-              <path d="M5 11.5V16.5C5 18.7 8.1 20.5 12 20.5C15.9 20.5 19 18.7 19 16.5V11.5L12 15L5 11.5Z" fill="#38BDF8"></path>
+              <path d="M5 11.5V16.5C5 18.7 8.1 20.5 12 20.5C15.9 20.5 19 18.7 19 16.5V11.5L12 15L5 11.5Z" fill="#D4A359"></path>
             </svg>
           </div>
           <div class="min-w-0">
-            <span class="block font-bold text-base leading-tight">Panel Admin UJJN</span>
-            <span class="block text-xs text-white/75 truncate">Manajemen Pusat Bantuan &amp; FAQ Berkategori</span>
+            <span class="block font-bold text-sm sm:text-base leading-tight break-words">Panel Admin — Universitas Jarak Jauh Nusantara</span>
+            <span class="block text-xs text-accent-light/90 truncate">Manajemen Pusat Bantuan &amp; FAQ Berkategori</span>
           </div>
         </a>
       </div>
 
       <div class="flex flex-wrap items-center gap-2 sm:gap-3">
-        <span class="hidden sm:inline-flex items-center gap-1.5 text-xs bg-white/10 px-3 py-1.5 rounded-full">
-          <span class="material-symbols-outlined text-sm">person</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-xs bg-white/10 border border-white/15 px-3 py-1.5 rounded-full">
+          <span class="material-symbols-outlined text-sm text-accent-light">person</span>
           <span>{{ auth()->user()->name }} ({{ auth()->user()->email }})</span>
         </span>
 
         <a
           href="{{ route('home') }}"
-          class="inline-flex items-center gap-1.5 rounded-lg bg-white/15 hover:bg-white/25 px-3 py-2 text-xs sm:text-sm font-semibold text-white transition-colors"
+          class="inline-flex items-center gap-1.5 rounded-lg bg-accent-soft/15 hover:bg-accent-soft/25 border border-accent-light/35 px-3 py-2 text-xs sm:text-sm font-semibold text-white transition-colors"
         >
-          <span class="material-symbols-outlined text-base">public</span>
+          <span class="material-symbols-outlined text-base text-accent-light">public</span>
           <span>Halaman Publik</span>
         </a>
 
@@ -80,7 +86,7 @@
           @csrf
           <button
             type="submit"
-            class="inline-flex items-center gap-1.5 rounded-lg bg-red-600 hover:bg-red-700 px-3 py-2 text-xs sm:text-sm font-semibold text-white transition-colors"
+            class="inline-flex items-center gap-1.5 rounded-lg bg-primary hover:bg-primary-dark border border-white/20 px-3 py-2 text-xs sm:text-sm font-semibold text-white transition-colors"
           >
             <span class="material-symbols-outlined text-base">logout</span>
             <span>Logout</span>
@@ -90,18 +96,18 @@
     </div>
 
     <!-- Sub-Navigasi Modul CRUD -->
-    <div class="bg-primary-dark/70 border-t border-white/10">
+    <div class="bg-primary border-t border-white/10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-2 overflow-x-auto">
         <a
           href="{{ route('admin.faqs.index') }}"
-          class="inline-flex items-center gap-2 px-4 py-3 text-sm font-semibold border-b-2 whitespace-nowrap transition-colors {{ request()->routeIs('admin.faqs.*') ? 'border-sky-300 text-white' : 'border-transparent text-white/75 hover:text-white' }}"
+          class="inline-flex items-center gap-2 px-4 py-3 text-sm font-semibold border-b-2 whitespace-nowrap transition-colors {{ request()->routeIs('admin.faqs.*') ? 'border-accent-light text-white' : 'border-transparent text-white/75 hover:text-white' }}"
         >
           <span class="material-symbols-outlined text-lg">quiz</span>
           <span>Pertanyaan FAQ</span>
         </a>
         <a
           href="{{ route('admin.faq-categories.index') }}"
-          class="inline-flex items-center gap-2 px-4 py-3 text-sm font-semibold border-b-2 whitespace-nowrap transition-colors {{ request()->routeIs('admin.faq-categories.*') ? 'border-sky-300 text-white' : 'border-transparent text-white/75 hover:text-white' }}"
+          class="inline-flex items-center gap-2 px-4 py-3 text-sm font-semibold border-b-2 whitespace-nowrap transition-colors {{ request()->routeIs('admin.faq-categories.*') ? 'border-accent-light text-white' : 'border-transparent text-white/75 hover:text-white' }}"
         >
           <span class="material-symbols-outlined text-lg">category</span>
           <span>Kategori FAQ</span>
@@ -146,7 +152,7 @@
   </main>
 
   <footer class="border-t border-outline-variant bg-white py-4 px-4 text-center text-xs text-on-surface-variant">
-    &copy; 2026 Panel Admin Universitas Jarak Jauh Nusantara (UJJN) &bull; Project 17
+    &copy; 2026 Panel Admin Universitas Jarak Jauh Nusantara &bull; Project 17
   </footer>
 </body>
 </html>

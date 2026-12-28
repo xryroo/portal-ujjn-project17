@@ -7,7 +7,7 @@
   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
     <div>
       <h1 class="text-2xl font-bold text-on-surface">Pertanyaan FAQ</h1>
-      <p class="text-sm text-on-surface-variant mt-0.5">Kelola pertanyaan dan jawaban pada modul Pusat Bantuan Portal UJJN.</p>
+      <p class="text-sm text-on-surface-variant mt-0.5">Kelola pertanyaan dan jawaban pada modul Pusat Bantuan Universitas Jarak Jauh Nusantara.</p>
     </div>
     <a
       href="{{ route('admin.faqs.create') }}"
@@ -39,7 +39,7 @@
       </div>
     </div>
     <div class="bg-white border border-outline-variant rounded-xl p-4 flex items-center gap-3.5 shadow-sm">
-      <div class="w-11 h-11 rounded-lg bg-accent-soft text-accent flex items-center justify-center shrink-0">
+      <div class="w-11 h-11 rounded-lg bg-accent-soft border border-accent-border text-accent-dark flex items-center justify-center shrink-0">
         <span class="material-symbols-outlined">category</span>
       </div>
       <div>
@@ -59,7 +59,7 @@
         type="search"
         value="{{ $search }}"
         placeholder="Cari pertanyaan atau jawaban FAQ..."
-        class="w-full rounded-lg border border-outline-variant px-3.5 py-2 text-sm focus:border-primary focus:ring-2 focus:ring-accent/25"
+        class="w-full rounded-lg border border-outline-variant px-3.5 py-2 text-sm focus:border-primary focus:ring-2 focus:ring-accent/30"
       >
     </div>
     <div class="w-full md:w-64">
@@ -67,7 +67,7 @@
       <select
         id="category_id"
         name="category_id"
-        class="w-full rounded-lg border border-outline-variant px-3.5 py-2 text-sm focus:border-primary focus:ring-2 focus:ring-accent/25"
+        class="w-full rounded-lg border border-outline-variant px-3.5 py-2 text-sm focus:border-primary focus:ring-2 focus:ring-accent/30"
       >
         <option value="">Semua Kategori</option>
         @foreach ($categories as $cat)
@@ -100,7 +100,7 @@
   <div class="bg-white border border-outline-variant rounded-2xl shadow-sm overflow-hidden">
     <div class="overflow-x-auto">
       <table class="min-w-full divide-y divide-outline-variant text-sm">
-        <thead class="bg-surface text-left text-xs font-bold uppercase tracking-wide text-on-surface-variant">
+        <thead class="bg-surface-alt text-left text-xs font-bold uppercase tracking-wide text-on-surface-variant">
           <tr>
             <th class="px-4 py-3.5 w-20">Urutan</th>
             <th class="px-4 py-3.5 w-44">Kategori</th>
@@ -111,10 +111,10 @@
         </thead>
         <tbody class="divide-y divide-outline-variant bg-white">
           @forelse ($faqs as $faq)
-            <tr class="hover:bg-surface/70 transition-colors align-top">
+            <tr class="hover:bg-surface/80 transition-colors align-top">
               <td class="px-4 py-4 font-semibold text-primary tabular-nums">{{ $faq->sort_order }}</td>
               <td class="px-4 py-4">
-                <span class="inline-flex items-center rounded-full bg-primary-container px-2.5 py-0.5 text-xs font-semibold text-primary">
+                <span class="inline-flex items-center rounded-full bg-accent-soft border border-accent-border px-2.5 py-0.5 text-xs font-semibold text-on-accent-soft">
                   {{ $faq->category?->name ?? 'Tanpa Kategori' }}
                 </span>
               </td>
@@ -152,7 +152,7 @@
                     @method('DELETE')
                     <button
                       type="submit"
-                      class="inline-flex items-center gap-1 rounded-lg border border-red-200 bg-red-50 hover:bg-red-600 hover:text-white px-3 py-1.5 text-xs font-semibold text-red-700 transition-colors"
+                      class="inline-flex items-center gap-1 rounded-lg border border-red-200 bg-red-50 hover:bg-red-700 hover:text-white px-3 py-1.5 text-xs font-semibold text-red-700 transition-colors"
                     >
                       <span class="material-symbols-outlined text-sm">delete</span>
                       <span>Hapus</span>

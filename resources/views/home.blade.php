@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portal resmi Universitas Jarak Jauh Nusantara (UJJN) — Pendidikan tinggi daring terakreditasi dengan layanan Pusat Bantuan & FAQ Berkategori.">
-  <title>Universitas Jarak Jauh Nusantara (UJJN) — Portal Pendidikan Tinggi Daring</title>
+  <meta name="description" content="Portal resmi Universitas Jarak Jauh Nusantara — Pendidikan tinggi daring terakreditasi dengan layanan Pusat Bantuan & FAQ Berkategori.">
+  <title>Universitas Jarak Jauh Nusantara — Portal Pendidikan Tinggi Daring</title>
 
   <!-- Google Fonts: Plus Jakarta Sans & Material Symbols Outlined -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,25 +19,29 @@
       theme: {
         extend: {
           colors: {
-            'primary': '#1E3A8A',
+            'primary': '#6B1D2F',
             'on-primary': '#FFFFFF',
-            'primary-dark': '#05297A',
-            'primary-container': '#EFF0FF',
-            'on-primary-container': '#00164E',
-            'accent': '#0284C7',
-            'accent-dark': '#006398',
+            'primary-dark': '#4F1322',
+            'primary-deep': '#2B0C14',
+            'primary-container': '#F7ECEF',
+            'on-primary-container': '#4F1322',
+            'accent': '#C9973E',
+            'accent-light': '#D4A359',
+            'accent-dark': '#9C7125',
             'on-accent-dark': '#FFFFFF',
-            'accent-soft': '#E7F2FF',
-            'on-accent-soft': '#003351',
-            'faq-answer': '#EFF6FF',
-            'surface': '#F8FAFC',
-            'on-surface': '#0F172A',
+            'accent-soft': '#FBF5E8',
+            'on-accent-soft': '#6E4E16',
+            'accent-border': '#E8D5B0',
+            'faq-answer': '#FDF7F8',
+            'surface': '#FAF7F2',
+            'surface-alt': '#F3ECE1',
+            'on-surface': '#1F181A',
             'surface-card': '#FFFFFF',
-            'on-surface-card': '#0F172A',
-            'surface-variant': '#EFF0FF',
-            'on-surface-variant': '#38485D',
-            'outline': '#68788F',
-            'outline-variant': '#E1E1EF',
+            'on-surface-card': '#1F181A',
+            'surface-variant': '#F3ECE1',
+            'on-surface-variant': '#5C5154',
+            'outline': '#8C7E81',
+            'outline-variant': '#E6DDD0',
             'success': '#15803D',
             'on-success': '#FFFFFF',
             'warning': '#B45309',
@@ -215,30 +219,30 @@
         news: [
           {
             id: 1,
-            slug: 'ujjn-luncurkan-beasiswa-prestasi-daerah-3t',
+            slug: 'universitas-jarak-jauh-nusantara-luncurkan-beasiswa-prestasi-daerah-3t',
             category: 'Berita Kampus',
             published_at: '24 Desember 2026',
-            title: 'UJJN Luncurkan Beasiswa Prestasi Daerah 3T untuk Semester Genap 2026/2027',
+            title: 'Universitas Jarak Jauh Nusantara Luncurkan Beasiswa Prestasi Daerah 3T Semester Genap 2026/2027',
             excerpt: 'Program beasiswa ini memberikan pembebasan biaya UKT hingga 100% bagi calon mahasiswa berprestasi dari wilayah terdepan, terluar, dan tertinggal.',
-            content: 'Universitas Jarak Jauh Nusantara (UJJN) secara resmi membuka pendaftaran Beasiswa Prestasi Daerah 3T untuk Semester Genap Tahun Akademik 2026/2027.\n\nProgram ini menargetkan 500 calon mahasiswa baru dari wilayah terdepan, terluar, dan tertinggal di seluruh Indonesia dengan cakupan pembebasan biaya UKT hingga 100% selama masa studi normal serta subsidi kuota belajar bulanan.\n\nCalon penerima beasiswa cukup mendaftar secara daring melalui portal admisi UJJN dan mengunggah surat keterangan domisili serta bukti prestasi akademik maupun nonakademik sebelum 15 Januari 2027.',
+            content: 'Universitas Jarak Jauh Nusantara secara resmi membuka pendaftaran Beasiswa Prestasi Daerah 3T untuk Semester Genap Tahun Akademik 2026/2027.\n\nProgram ini menargetkan 500 calon mahasiswa baru dari wilayah terdepan, terluar, dan tertinggal di seluruh Indonesia dengan cakupan pembebasan biaya UKT hingga 100% selama masa studi normal serta subsidi kuota belajar bulanan.\n\nCalon penerima beasiswa cukup mendaftar secara daring melalui portal admisi Universitas Jarak Jauh Nusantara dan mengunggah surat keterangan domisili serta bukti prestasi akademik maupun nonakademik sebelum 15 Januari 2027.',
           },
           {
             id: 2,
-            slug: 'kerja-sama-ujjn-industri-teknologi-nasional',
+            slug: 'kerja-sama-industri-teknologi-nasional',
             category: 'Kemitraan',
             published_at: '18 Desember 2026',
-            title: 'UJJN Gandeng 15 Perusahaan Teknologi untuk Magang Jarak Jauh Terakreditasi',
+            title: 'Universitas Jarak Jauh Nusantara Gandeng 15 Perusahaan Teknologi untuk Magang Daring Terakreditasi',
             excerpt: 'Mahasiswa semester lima ke atas kini dapat mengikuti program magang daring bersertifikat yang dikonversi hingga 20 SKS.',
-            content: 'UJJN menandatangani nota kesepahaman dengan 15 perusahaan teknologi dan finansial nasional guna memperluas peluang magang jarak jauh (remote internship) bagi mahasiswa seluruh program studi.\n\nMelalui skema ini, mahasiswa dapat mengerjakan proyek industri secara daring dengan pendampingan mentor profesional dan dosen pembimbing, serta memperoleh konversi nilai hingga 20 SKS sesuai ketentuan kurikulum nasional.',
+            content: 'Universitas Jarak Jauh Nusantara menandatangani nota kesepahaman dengan 15 perusahaan teknologi dan finansial nasional guna memperluas peluang magang jarak jauh (remote internship) bagi mahasiswa seluruh program studi.\n\nMelalui skema ini, mahasiswa dapat mengerjakan proyek industri secara daring dengan pendampingan mentor profesional dan dosen pembimbing, serta memperoleh konversi nilai hingga 20 SKS sesuai ketentuan kurikulum nasional.',
           },
           {
             id: 3,
-            slug: 'pembaruan-lms-ujjn-versi-4',
+            slug: 'pembaruan-lms-versi-4',
             category: 'Teknologi',
             published_at: '12 Desember 2026',
-            title: 'Pembaruan LMS UJJN v4.2 Hadirkan Mode Hemat Kuota dan Akses Modul Luring',
+            title: 'Pembaruan LMS v4.2 Hadirkan Mode Hemat Kuota dan Akses Modul Luring',
             excerpt: 'Fitur unduh modul terkompresi membantu mahasiswa di wilayah dengan jaringan terbatas tetap nyaman belajar setiap hari.',
-            content: 'Direktorat Teknologi Pembelajaran UJJN meluncurkan pembaruan LMS v4.2 yang menghadirkan mode hemat kuota serta fitur penyimpanan modul PDF dan ringkasan materi untuk dibaca secara luring.\n\nPembaruan ini dikembangkan berdasarkan masukan mahasiswa dari berbagai daerah di Indonesia agar aktivitas membaca bahan ajar dan menyusun tugas tetap lancar meski koneksi internet sedang tidak stabil.',
+            content: 'Direktorat Teknologi Pembelajaran Universitas Jarak Jauh Nusantara meluncurkan pembaruan LMS v4.2 yang menghadirkan mode hemat kuota serta fitur penyimpanan modul PDF dan ringkasan materi untuk dibaca secara luring.\n\nPembaruan ini dikembangkan berdasarkan masukan mahasiswa dari berbagai daerah di Indonesia agar aktivitas membaca bahan ajar dan menyusun tugas tetap lancar meski koneksi internet sedang tidak stabil.',
           },
         ],
 
@@ -248,21 +252,21 @@
             effective_date: '27 Desember 2026',
             title: 'Jadwal Registrasi Mata Kuliah & Pembayaran UKT Semester Genap 2026/2027',
             summary: 'Registrasi KRS dan pelunasan UKT dibuka mulai 4 hingga 25 Januari 2027 melalui portal akademik.',
-            content: 'Diberitahukan kepada seluruh mahasiswa aktif UJJN bahwa periode pengisian Kartu Rencana Studi (KRS) dan pembayaran UKT Semester Genap 2026/2027 dibuka pada tanggal 4 sampai 25 Januari 2027.\n\nMahasiswa disarankan berkonsultasi terlebih dahulu dengan dosen wali melalui fitur Konseling Akademik di LMS sebelum mengunci mata kuliah pilihan. Pembayaran dilakukan melalui kode Virtual Account resmi yang tertera di dasbor masing-masing.',
+            content: 'Diberitahukan kepada seluruh mahasiswa aktif Universitas Jarak Jauh Nusantara bahwa periode pengisian Kartu Rencana Studi (KRS) dan pembayaran UKT Semester Genap 2026/2027 dibuka pada tanggal 4 sampai 25 Januari 2027.\n\nMahasiswa disarankan berkonsultasi terlebih dahulu dengan dosen wali melalui fitur Konseling Akademik di LMS sebelum mengunci mata kuliah pilihan. Pembayaran dilakukan melalui kode Virtual Account resmi yang tertera di dasbor masing-masing.',
           },
           {
             id: 2,
             effective_date: '21 Desember 2026',
             title: 'Panduan Pelaksanaan Ujian Akhir Semester (UAS) Daring Berbasis Pengawasan',
             summary: 'Wajib melakukan uji perangkat kamera dan mikrofon paling lambat H-3 sebelum jadwal ujian.',
-            content: 'Pelaksanaan Ujian Akhir Semester (UAS) Ganjil 2026/2027 dilaksanakan sepenuhnya secara daring melalui sistem ujian terenkripsi UJJN.\n\nSeluruh peserta ujian diwajibkan melakukan simulasi uji perangkat (laptop, kamera web, dan peramban terbaru) paling lambat 3 hari sebelum sesi ujian dimulai untuk memastikan kelancaran verifikasi identitas.',
+            content: 'Pelaksanaan Ujian Akhir Semester (UAS) Ganjil 2026/2027 dilaksanakan sepenuhnya secara daring melalui sistem ujian terenkripsi Universitas Jarak Jauh Nusantara.\n\nSeluruh peserta ujian diwajibkan melakukan simulasi uji perangkat (laptop, kamera web, dan peramban terbaru) paling lambat 3 hari sebelum sesi ujian dimulai untuk memastikan kelancaran verifikasi identitas.',
           },
           {
             id: 3,
             effective_date: '15 Desember 2026',
-            title: 'Pemeliharaan Terjadwal Sistem LMS UJJN pada Akhir Pekan',
+            title: 'Pemeliharaan Terjadwal Sistem LMS pada Akhir Pekan',
             summary: 'Peningkatan kapasitas server LMS dilaksanakan pada Minggu, 3 Januari 2027 pukul 00.00–04.00 WIB.',
-            content: 'Dalam rangka peningkatan performa dan keamanan server menjelang Semester Genap, LMS UJJN akan menjalani pemeliharaan terjadwal pada Minggu, 3 Januari 2027 pukul 00.00 hingga 04.00 WIB.\n\nSelama rentang waktu tersebut akses login sementara tidak tersedia. Mahasiswa diharapkan mengunduh modul yang dibutuhkan sebelum jadwal pemeliharaan dimulai.',
+            content: 'Dalam rangka peningkatan performa dan keamanan server menjelang Semester Genap, LMS Universitas Jarak Jauh Nusantara akan menjalani pemeliharaan terjadwal pada Minggu, 3 Januari 2027 pukul 00.00 hingga 04.00 WIB.\n\nSelama rentang waktu tersebut akses login sementara tidak tersedia. Mahasiswa diharapkan mengunduh modul yang dibutuhkan sebelum jadwal pemeliharaan dimulai.',
           },
           {
             id: 4,
@@ -474,27 +478,31 @@
 
     <!-- 1. Navbar Fixed Top -->
     <header class="fixed top-0 inset-x-0 z-50 w-full max-w-full bg-surface-card/95 backdrop-blur-sm border-b border-outline-variant shadow-sm">
-      <div class="w-full max-w-[1240px] mx-auto px-4 sm:px-page-margin h-16 lg:h-20 flex items-center justify-between gap-2 sm:gap-3 lg:gap-gutter-lg min-w-0">
+      <div class="w-full max-w-[1240px] mx-auto px-4 sm:px-page-margin h-16 lg:h-20 flex items-center justify-between gap-2 sm:gap-3 lg:gap-gutter-md min-w-0">
         <!-- Brand / Logo -->
         <a
           href="#beranda"
           @click="activeNav = 'beranda'; mobileMenuOpen = false"
-          class="flex items-center gap-2 sm:gap-gutter-sm flex-1 md:flex-none min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-DEFAULT"
+          class="flex items-center gap-2 sm:gap-2.5 flex-1 md:flex-none min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-DEFAULT"
         >
-          <div class="w-9 h-9 lg:w-10 lg:h-10 rounded-DEFAULT bg-primary flex items-center justify-center shrink-0" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <div class="w-8 h-8 sm:w-9 sm:h-9 lg:w-10 lg:h-10 rounded-DEFAULT bg-primary flex items-center justify-center shrink-0 shadow-xs border border-accent/30" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M12 3L2 8L12 13L22 8L12 3Z" fill="#FFFFFF"></path>
-              <path d="M5 11.5V16.5C5 18.7 8.1 20.5 12 20.5C15.9 20.5 19 18.7 19 16.5V11.5L12 15L5 11.5Z" fill="#38BDF8"></path>
+              <path d="M5 11.5V16.5C5 18.7 8.1 20.5 12 20.5C15.9 20.5 19 18.7 19 16.5V11.5L12 15L5 11.5Z" fill="#D4A359"></path>
             </svg>
           </div>
-          <div class="flex flex-col min-w-0">
-            <span class="font-headline text-title-md lg:text-title-lg text-primary leading-tight">UJJN</span>
-            <span class="md:hidden xl:inline font-label text-[11px] xl:text-label-sm text-on-surface-variant truncate">Universitas Jarak Jauh Nusantara</span>
+          <div class="flex flex-col min-w-0 max-w-[175px] sm:max-w-[240px] md:max-w-[190px] xl:max-w-[270px]">
+            <span class="font-headline text-[12px] sm:text-[14px] xl:text-[15px] font-extrabold text-primary leading-[1.2] tracking-[-0.01em] break-words">
+              Universitas Jarak Jauh Nusantara
+            </span>
+            <span class="hidden xl:inline font-label text-[11px] text-on-surface-variant leading-tight mt-0.5">
+              Pendidikan Tinggi Daring Terakreditasi
+            </span>
           </div>
         </a>
 
         <!-- Navigasi Desktop (selalu tampil di layar desktop 1366px via md:flex) -->
-        <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-1 lg:gap-gutter-md">
+        <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-1 lg:gap-2 xl:gap-gutter-sm">
           <a
             href="#beranda"
             @click="activeNav = 'beranda'"
@@ -502,7 +510,7 @@
             :class="activeNav === 'beranda'
               ? 'bg-primary-container text-primary border-b-2 border-primary'
               : 'text-on-surface-variant hover:text-primary hover:bg-surface'"
-            class="px-3 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-lg transition-colors duration-state-change whitespace-nowrap"
+            class="px-2.5 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-md lg:text-label-lg transition-colors duration-state-change whitespace-nowrap"
           >Beranda</a>
           <a
             href="#profil"
@@ -511,7 +519,7 @@
             :class="activeNav === 'profil'
               ? 'bg-primary-container text-primary border-b-2 border-primary'
               : 'text-on-surface-variant hover:text-primary hover:bg-surface'"
-            class="px-3 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-lg transition-colors duration-state-change whitespace-nowrap"
+            class="px-2.5 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-md lg:text-label-lg transition-colors duration-state-change whitespace-nowrap"
           >Profil</a>
           <a
             href="#program-studi"
@@ -520,7 +528,7 @@
             :class="activeNav === 'program-studi'
               ? 'bg-primary-container text-primary border-b-2 border-primary'
               : 'text-on-surface-variant hover:text-primary hover:bg-surface'"
-            class="px-3 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-lg transition-colors duration-state-change whitespace-nowrap"
+            class="px-2.5 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-md lg:text-label-lg transition-colors duration-state-change whitespace-nowrap"
           >Program Studi</a>
           <a
             href="#berita"
@@ -529,7 +537,7 @@
             :class="activeNav === 'berita'
               ? 'bg-primary-container text-primary border-b-2 border-primary'
               : 'text-on-surface-variant hover:text-primary hover:bg-surface'"
-            class="px-3 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-lg transition-colors duration-state-change whitespace-nowrap"
+            class="px-2.5 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-md lg:text-label-lg transition-colors duration-state-change whitespace-nowrap"
           >Berita</a>
           <a
             href="#pusat-bantuan"
@@ -538,16 +546,16 @@
             :class="activeNav === 'pusat-bantuan'
               ? 'bg-primary-container text-primary border-b-2 border-primary'
               : 'text-on-surface-variant hover:text-primary hover:bg-surface'"
-            class="px-3 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-lg transition-colors duration-state-change whitespace-nowrap"
+            class="px-2.5 lg:px-3.5 py-2 rounded-DEFAULT font-label text-label-md lg:text-label-lg transition-colors duration-state-change whitespace-nowrap"
           >Pusat Bantuan/FAQ</a>
         </nav>
 
         <!-- Aksi Kanan Navbar -->
-        <div class="flex items-center gap-2 sm:gap-gutter-sm shrink-0">
+        <div class="flex items-center gap-1.5 sm:gap-gutter-sm shrink-0">
           <button
             type="button"
             @click="openAdmissionModal()"
-            class="inline-flex items-center justify-center min-h-[40px] px-3 sm:px-gutter-lg py-2 lg:py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-md sm:text-label-lg hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change whitespace-nowrap"
+            class="inline-flex items-center justify-center min-h-[38px] sm:min-h-[40px] px-3 sm:px-gutter-lg py-2 lg:py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-md sm:text-label-lg hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change whitespace-nowrap shadow-xs"
           >
             <span class="sm:hidden">Daftar</span>
             <span class="hidden sm:inline">Daftar Sekarang</span>
@@ -622,7 +630,7 @@
         <div class="w-full max-w-[1240px] mx-auto px-4 sm:px-page-margin py-8 sm:py-section-sm lg:py-20">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
             <div class="lg:col-span-6 min-w-0 flex flex-col gap-gutter-md lg:gap-gutter-lg">
-              <div class="inline-flex w-fit max-w-full items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-accent-soft text-on-accent-soft">
+              <div class="inline-flex w-fit max-w-full items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-accent-soft text-on-accent-soft border border-accent-border">
                 <span class="material-symbols-outlined text-label-lg text-accent-dark shrink-0" aria-hidden="true">verified</span>
                 <span class="font-label text-label-sm sm:text-label-md break-words">Terakreditasi Nasional &bull; PDDikti Resmi</span>
               </div>
@@ -632,14 +640,14 @@
               </h1>
 
               <p class="font-body text-body-md sm:text-body-lg text-on-surface-variant max-w-prose text-pretty break-words">
-                Universitas Jarak Jauh Nusantara (UJJN) menghadirkan pendidikan tinggi daring yang terstruktur, inklusif, dan terjangkau bagi pelajar maupun profesional di seluruh Nusantara.
+                Universitas Jarak Jauh Nusantara menghadirkan pendidikan tinggi daring yang terstruktur, inklusif, dan terjangkau bagi pelajar maupun profesional di seluruh Indonesia.
               </p>
 
               <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md pt-1 w-full">
                 <button
                   type="button"
                   @click="openAdmissionModal()"
-                  class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change shadow-sm"
                 >
                   <span>Daftar Mahasiswa Baru</span>
                 </button>
@@ -655,7 +663,7 @@
             </div>
 
             <div class="lg:col-span-6 min-w-0">
-              <div class="w-full max-w-full rounded-lg lg:rounded-xl overflow-hidden border border-outline-variant bg-primary-container shadow-sm">
+              <div class="w-full max-w-full rounded-lg lg:rounded-xl overflow-hidden border border-accent-border bg-surface-alt shadow-sm">
                 <img
                   src="{{ asset('assets/images/hero-mahasiswa.jpg') }}"
                   alt="Mahasiswa Universitas Jarak Jauh Nusantara belajar daring menggunakan laptop di ruang belajar yang nyaman"
@@ -680,7 +688,7 @@
             </div>
 
             <div class="min-w-0 flex items-center gap-gutter-md bg-surface rounded-md lg:rounded-lg p-gutter-md lg:p-gutter-lg border border-outline-variant">
-              <div class="w-11 h-11 lg:w-12 lg:h-12 rounded-md bg-accent-soft text-accent-dark flex items-center justify-center shrink-0" aria-hidden="true">
+              <div class="w-11 h-11 lg:w-12 lg:h-12 rounded-md bg-accent-soft text-accent-dark border border-accent-border flex items-center justify-center shrink-0" aria-hidden="true">
                 <span class="material-symbols-outlined">school</span>
               </div>
               <div class="min-w-0">
@@ -707,7 +715,7 @@
         <div class="w-full max-w-[1240px] mx-auto px-4 sm:px-page-margin">
           <div class="w-full max-w-full bg-surface-card border border-outline-variant rounded-lg lg:rounded-xl p-4 sm:p-gutter-xl shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
             <div class="lg:col-span-4 min-w-0">
-              <div class="w-full max-w-full rounded-md lg:rounded-lg overflow-hidden border border-outline-variant bg-surface">
+              <div class="w-full max-w-full rounded-md lg:rounded-lg overflow-hidden border border-accent-border bg-surface-alt">
                 <img
                   src="{{ asset('assets/images/rektor-ujjn.jpg') }}"
                   alt="Potret Prof. Dr. Hendra Wijaya, M.Sc., Rektor Universitas Jarak Jauh Nusantara"
@@ -720,7 +728,7 @@
             </div>
 
             <div class="lg:col-span-8 min-w-0 flex flex-col gap-gutter-md">
-              <span class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-md">
+              <span class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft border border-accent-border font-label text-label-md">
                 Sambutan Rektor
               </span>
               <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance break-words">
@@ -750,52 +758,52 @@
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-stretch">
             <!-- Kartu Visi -->
-            <article class="lg:col-span-5 min-w-0 max-w-full bg-primary text-on-primary rounded-lg p-5 sm:p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-lg shadow-sm">
+            <article class="lg:col-span-5 min-w-0 max-w-full bg-primary text-on-primary rounded-lg p-5 sm:p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-lg shadow-sm border border-primary-dark">
               <div class="flex flex-col gap-gutter-md min-w-0">
-                <div class="w-12 h-12 rounded-md bg-primary-dark flex items-center justify-center shrink-0" aria-hidden="true">
-                  <span class="material-symbols-outlined text-on-primary">visibility</span>
+                <div class="w-12 h-12 rounded-md bg-primary-dark border border-accent-light/30 flex items-center justify-center shrink-0" aria-hidden="true">
+                  <span class="material-symbols-outlined text-accent-light">visibility</span>
                 </div>
-                <h3 class="font-headline text-headline-sm lg:text-headline-md text-on-primary">Visi UJJN</h3>
+                <h3 class="font-headline text-headline-sm lg:text-headline-md text-on-primary">Visi Universitas Jarak Jauh Nusantara</h3>
                 <p class="font-body text-body-md sm:text-body-lg text-on-primary/95 text-pretty break-words">
                   Menjadi universitas pendidikan jarak jauh terdepan di Indonesia yang menghadirkan pembelajaran digital berkualitas, inklusif, dan adaptif terhadap kebutuhan dunia kerja global pada tahun 2030.
                 </p>
               </div>
-              <div class="pt-gutter-md border-t border-on-primary/20 flex items-center gap-gutter-sm min-w-0">
-                <span class="material-symbols-outlined text-label-lg shrink-0" aria-hidden="true">auto_awesome</span>
-                <span class="font-label text-label-md break-words">Inklusif &bull; Terakreditasi &bull; Inovatif</span>
+              <div class="pt-gutter-md border-t border-accent-light/25 flex items-center gap-gutter-sm min-w-0">
+                <span class="material-symbols-outlined text-label-lg text-accent-light shrink-0" aria-hidden="true">auto_awesome</span>
+                <span class="font-label text-label-md text-on-primary/95 break-words">Inklusif &bull; Terakreditasi &bull; Prestisius</span>
               </div>
             </article>
 
             <!-- Kartu Misi -->
             <article class="lg:col-span-7 min-w-0 max-w-full bg-surface-card border border-outline-variant rounded-lg p-5 sm:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
               <div class="flex items-center gap-gutter-md min-w-0">
-                <div class="w-12 h-12 rounded-md bg-accent-soft text-accent-dark flex items-center justify-center shrink-0" aria-hidden="true">
+                <div class="w-12 h-12 rounded-md bg-accent-soft text-accent-dark border border-accent-border flex items-center justify-center shrink-0" aria-hidden="true">
                   <span class="material-symbols-outlined">flag</span>
                 </div>
-                <h3 class="font-headline text-headline-sm lg:text-headline-md text-on-surface">Misi UJJN</h3>
+                <h3 class="font-headline text-headline-sm lg:text-headline-md text-on-surface">Misi Universitas Jarak Jauh Nusantara</h3>
               </div>
 
               <ul class="flex flex-col gap-gutter-md min-w-0">
                 <li class="flex items-start gap-gutter-sm sm:gap-gutter-md min-w-0">
-                  <span class="material-symbols-outlined text-accent-dark shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
                   <p class="font-body text-body-md text-on-surface-variant text-pretty break-words min-w-0">
                     Menyelenggarakan kurikulum pendidikan tinggi berbasis teknologi digital yang mudah diakses dari seluruh wilayah Indonesia.
                   </p>
                 </li>
                 <li class="flex items-start gap-gutter-sm sm:gap-gutter-md min-w-0">
-                  <span class="material-symbols-outlined text-accent-dark shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
                   <p class="font-body text-body-md text-on-surface-variant text-pretty break-words min-w-0">
                     Mengembangkan sistem tutorial daring, bahan ajar interaktif, dan evaluasi akademik yang transparan serta objektif.
                   </p>
                 </li>
                 <li class="flex items-start gap-gutter-sm sm:gap-gutter-md min-w-0">
-                  <span class="material-symbols-outlined text-accent-dark shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
                   <p class="font-body text-body-md text-on-surface-variant text-pretty break-words min-w-0">
                     Menjalin kemitraan strategis dengan industri nasional guna memastikan relevansi kompetensi lulusan di dunia kerja.
                   </p>
                 </li>
                 <li class="flex items-start gap-gutter-sm sm:gap-gutter-md min-w-0">
-                  <span class="material-symbols-outlined text-accent-dark shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
                   <p class="font-body text-body-md text-on-surface-variant text-pretty break-words min-w-0">
                     Memberikan layanan bimbingan akademik dan konseling mahasiswa jarak jauh yang humanis, cepat, dan responsif.
                   </p>
@@ -807,7 +815,7 @@
       </section>
 
       <!-- 5. Program Studi (6 Prodi: D3, S1, S2) -->
-      <section id="program-studi" class="w-full max-w-full py-gutter-xl sm:py-section-sm lg:py-section-lg bg-surface-card border-y border-outline-variant scroll-mt-20">
+      <section id="program-studi" class="w-full max-w-full py-gutter-xl sm:py-section-sm lg:py-section-lg bg-surface-alt border-y border-outline-variant scroll-mt-20">
         <div class="w-full max-w-[1240px] mx-auto px-4 sm:px-page-margin">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg lg:mb-gutter-xl">
             <div class="min-w-0">
@@ -828,13 +836,13 @@
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch">
             <template x-for="prodi in study_programs" :key="prodi.id">
-              <article class="h-full min-w-0 max-w-full flex flex-col justify-between gap-gutter-md bg-surface text-on-surface border border-outline-variant rounded-lg p-5 sm:p-gutter-lg shadow-sm hover:border-accent hover:shadow-md transition-all duration-state-change">
+              <article class="h-full min-w-0 max-w-full flex flex-col justify-between gap-gutter-md bg-surface-card text-on-surface border border-outline-variant rounded-lg p-5 sm:p-gutter-lg shadow-sm hover:border-accent hover:shadow-md transition-all duration-state-change">
                 <div class="flex flex-col gap-gutter-sm min-w-0">
                   <header class="flex flex-wrap items-center justify-between gap-2">
                     <span
                       :class="prodi.degree === 'D3'
-                        ? 'bg-accent-soft text-on-accent-soft'
-                        : (prodi.degree === 'S2' ? 'bg-primary-container text-on-primary-container border border-primary/20' : 'bg-primary text-on-primary')"
+                        ? 'bg-accent-soft text-on-accent-soft border border-accent-border'
+                        : (prodi.degree === 'S2' ? 'bg-primary-container text-primary border border-primary/20' : 'bg-primary text-on-primary')"
                       class="inline-flex items-center px-3 py-1 rounded-full font-label text-label-md"
                       x-text="prodi.degree_label"
                     ></span>
@@ -877,7 +885,7 @@
             <template x-for="fac in facilities" :key="fac.id">
               <article class="h-full min-w-0 max-w-full bg-surface-card border border-outline-variant rounded-lg p-4 sm:p-gutter-md lg:p-gutter-lg flex sm:flex-col items-start gap-gutter-md shadow-sm hover:border-accent transition-colors duration-state-change">
                 <div
-                  :class="fac.tone === 'primary' ? 'bg-primary-container text-primary' : 'bg-accent-soft text-accent-dark'"
+                  :class="fac.tone === 'primary' ? 'bg-primary-container text-primary' : 'bg-accent-soft text-accent-dark border border-accent-border'"
                   class="w-11 h-11 lg:w-12 lg:h-12 rounded-md flex items-center justify-center shrink-0"
                   aria-hidden="true"
                 >
@@ -899,7 +907,7 @@
           <div class="mb-gutter-lg lg:mb-gutter-xl">
             <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Berita &amp; Pengumuman Terbaru</h2>
             <p class="font-body text-body-md sm:text-body-lg text-on-surface-variant mt-gutter-xs">
-              Informasi terkini seputar kegiatan kampus, jadwal registrasi, tutorial online, dan kebijakan akademik UJJN.
+              Informasi terkini seputar kegiatan kampus, jadwal registrasi, tutorial online, dan kebijakan akademik Universitas Jarak Jauh Nusantara.
             </p>
           </div>
 
@@ -910,7 +918,7 @@
               <article class="w-full max-w-full bg-surface border border-outline-variant rounded-lg lg:rounded-xl overflow-hidden shadow-sm">
                 <img
                   src="{{ asset('assets/images/berita-seminar.jpg') }}"
-                  alt="Mahasiswa UJJN berdiskusi dalam seminar literasi digital di ruang perpustakaan modern"
+                  alt="Mahasiswa Universitas Jarak Jauh Nusantara berdiskusi dalam seminar literasi digital di ruang perpustakaan modern"
                   width="1200"
                   height="675"
                   loading="lazy"
@@ -918,10 +926,10 @@
                 >
                 <div class="p-4 sm:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md min-w-0">
                   <div class="flex flex-wrap items-center gap-gutter-sm sm:gap-gutter-md">
-                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-md" x-text="news[0].category">Berita Kampus</span>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container text-primary font-label text-label-md" x-text="news[0].category">Berita Kampus</span>
                     <span class="font-label text-label-md text-on-surface-variant tabular-nums" x-text="news[0].published_at">24 Desember 2026</span>
                   </div>
-                  <h3 class="font-headline text-title-lg sm:text-headline-md text-on-surface text-balance break-words" x-text="news[0].title">UJJN Luncurkan Beasiswa Prestasi Daerah 3T untuk Semester Genap 2026/2027</h3>
+                  <h3 class="font-headline text-title-lg sm:text-headline-md text-on-surface text-balance break-words" x-text="news[0].title">Universitas Jarak Jauh Nusantara Luncurkan Beasiswa Prestasi Daerah 3T Semester Genap 2026/2027</h3>
                   <p class="font-body text-body-md text-on-surface-variant text-pretty break-words" x-text="news[0].excerpt">Program beasiswa ini memberikan pembebasan biaya UKT hingga 100% bagi calon mahasiswa berprestasi dari wilayah terdepan, terluar, dan tertinggal.</p>
                   <button
                     type="button"
@@ -940,7 +948,7 @@
                   <article class="min-w-0 max-w-full bg-surface border border-outline-variant rounded-lg p-4 sm:p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-sm hover:border-accent transition-colors duration-state-change">
                     <div class="flex flex-col gap-2 min-w-0">
                       <div class="flex flex-wrap items-center justify-between gap-2">
-                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-sm" x-text="item.category"></span>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-accent-soft text-on-accent-soft border border-accent-border font-label text-label-sm" x-text="item.category"></span>
                         <span class="font-label text-label-sm text-on-surface-variant tabular-nums" x-text="item.published_at"></span>
                       </div>
                       <h3 class="font-headline text-title-md text-on-surface text-balance break-words" x-text="item.title"></h3>
@@ -963,7 +971,7 @@
             <aside class="lg:col-span-5 min-w-0 max-w-full w-full bg-surface border border-outline-variant rounded-lg lg:rounded-xl p-4 sm:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md shadow-sm">
               <div class="flex items-center justify-between gap-gutter-sm pb-gutter-md border-b border-outline-variant">
                 <h3 class="font-headline text-title-lg lg:text-headline-sm text-on-surface">Pengumuman Akademik</h3>
-                <span class="material-symbols-outlined text-accent-dark shrink-0" aria-hidden="true">campaign</span>
+                <span class="material-symbols-outlined text-accent shrink-0" aria-hidden="true">campaign</span>
               </div>
 
               <div class="flex flex-col divide-y divide-outline-variant min-w-0">
@@ -974,7 +982,7 @@
                     class="w-full min-w-0 py-gutter-md first:pt-0 last:pb-0 group text-left flex flex-col gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
                   >
                     <div class="flex items-center justify-between gap-2 w-full">
-                      <span class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-sm tabular-nums" x-text="ann.effective_date"></span>
+                      <span class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-accent-soft text-on-accent-soft border border-accent-border font-label text-label-sm tabular-nums" x-text="ann.effective_date"></span>
                       <span class="material-symbols-outlined text-label-lg text-outline group-hover:text-primary transition-colors shrink-0" aria-hidden="true">chevron_right</span>
                     </div>
                     <span class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-state-change break-words" x-text="ann.title"></span>
@@ -988,11 +996,11 @@
       </section>
 
       <!-- 8. Modul Khusus — Pusat Bantuan: FAQ Berkategori (Alpine.js + Database Laravel) -->
-      <section id="pusat-bantuan" class="w-full max-w-full py-gutter-xl sm:py-section-sm lg:py-section-lg bg-primary-container/50 scroll-mt-20">
+      <section id="pusat-bantuan" class="w-full max-w-full py-gutter-xl sm:py-section-sm lg:py-section-lg bg-surface-alt scroll-mt-20">
         <div class="w-full max-w-[960px] mx-auto px-4 sm:px-page-margin flex flex-col gap-gutter-lg lg:gap-gutter-xl">
           <!-- Header Modul FAQ -->
           <div class="text-left sm:text-center flex flex-col sm:items-center gap-gutter-sm min-w-0">
-            <span class="inline-flex w-fit max-w-full items-center px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-md">
+            <span class="inline-flex w-fit max-w-full items-center px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft border border-accent-border font-label text-label-md">
               Modul Khusus &bull; Layanan Informasi Mandiri
             </span>
             <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface break-words">
@@ -1013,7 +1021,7 @@
                 type="search"
                 x-model="searchQuery"
                 placeholder="Cari pendaftaran, UKT, LMS, ujian..."
-                class="block w-full max-w-full min-w-0 pl-11 sm:pl-12 pr-10 sm:pr-12 py-3.5 sm:py-4 rounded-lg bg-surface-card text-on-surface placeholder:text-on-surface-variant border-2 border-primary/25 focus:border-primary focus:ring-2 focus:ring-accent/25 font-body text-body-md sm:text-body-lg shadow-sm transition-colors duration-state-change"
+                class="block w-full max-w-full min-w-0 pl-11 sm:pl-12 pr-10 sm:pr-12 py-3.5 sm:py-4 rounded-lg bg-surface-card text-on-surface placeholder:text-on-surface-variant border-2 border-accent-border focus:border-primary focus:ring-2 focus:ring-accent/30 font-body text-body-md sm:text-body-lg shadow-sm transition-colors duration-state-change"
               >
               <button
                 type="button"
@@ -1053,8 +1061,8 @@
                 <span>Semua</span>
                 <span
                   :class="selectedCategorySlug === 'semua'
-                    ? 'bg-on-primary/20 text-on-primary'
-                    : 'bg-primary-container text-primary'"
+                    ? 'bg-white/20 text-on-primary'
+                    : 'bg-accent-soft text-on-accent-soft border border-accent-border'"
                   class="inline-flex items-center justify-center min-w-[24px] px-2 py-0.5 rounded-full font-label text-label-sm tabular-nums"
                   x-text="getCategoryCount(null)"
                 >{{ $faqs->count() }}</span>
@@ -1075,8 +1083,8 @@
                   <span x-text="category.name"></span>
                   <span
                     :class="selectedCategorySlug === category.slug
-                      ? 'bg-on-primary/20 text-on-primary'
-                      : 'bg-primary-container text-primary'"
+                      ? 'bg-white/20 text-on-primary'
+                      : 'bg-accent-soft text-on-accent-soft border border-accent-border'"
                     class="inline-flex items-center justify-center min-w-[24px] px-2 py-0.5 rounded-full font-label text-label-sm tabular-nums"
                     x-text="getCategoryCount(category.id)"
                   ></span>
@@ -1088,7 +1096,7 @@
             <div id="faq-list" class="flex flex-col gap-gutter-sm w-full max-w-full min-w-0">
               <template x-for="faq in getFilteredFaqs()" :key="faq.id">
                 <article
-                  :class="openFaqId === faq.id ? 'border-accent shadow-md' : 'border-outline-variant shadow-sm'"
+                  :class="openFaqId === faq.id ? 'border-primary/40 shadow-md' : 'border-outline-variant shadow-sm'"
                   class="w-full max-w-full min-w-0 bg-surface-card border rounded-md overflow-hidden transition-all duration-state-change"
                 >
                   <h3>
@@ -1098,11 +1106,11 @@
                       :aria-expanded="(openFaqId === faq.id).toString()"
                       :aria-controls="'faq-panel-' + faq.id"
                       :id="'faq-trigger-' + faq.id"
-                      class="w-full max-w-full text-left flex items-center justify-between gap-3 sm:gap-gutter-md px-4 sm:px-gutter-lg py-4 cursor-pointer hover:bg-primary-container/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent transition-colors duration-state-change"
+                      class="w-full max-w-full text-left flex items-center justify-between gap-3 sm:gap-gutter-md px-4 sm:px-gutter-lg py-4 cursor-pointer hover:bg-primary-container/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent transition-colors duration-state-change"
                     >
                       <div class="flex flex-col gap-1 min-w-0 flex-1">
                         <span
-                          class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-primary-container text-primary font-label text-[11px]"
+                          class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-accent-soft text-on-accent-soft border border-accent-border font-label text-[11px]"
                           x-text="getCategoryName(faq.faq_category_id)"
                         ></span>
                         <span class="font-title text-title-md text-on-surface break-words" x-text="faq.question"></span>
@@ -1129,9 +1137,9 @@
                     :id="'faq-panel-' + faq.id"
                     role="region"
                     :aria-labelledby="'faq-trigger-' + faq.id"
-                    class="px-4 sm:px-gutter-lg py-4 bg-[#EFF6FF] border-t border-outline-variant/70 border-l-4 border-l-accent"
+                    class="px-4 sm:px-gutter-lg py-4 bg-[#FDF7F8] border-t border-outline-variant/80 border-l-4 border-l-primary"
                   >
-                    <p class="font-body text-body-md text-on-accent-soft text-pretty break-words leading-relaxed whitespace-pre-line" x-text="faq.answer"></p>
+                    <p class="font-body text-body-md text-on-surface-variant text-pretty break-words leading-relaxed whitespace-pre-line" x-text="faq.answer"></p>
                   </div>
                 </article>
               </template>
@@ -1142,14 +1150,14 @@
                 x-show="getFilteredFaqs().length === 0"
                 class="w-full max-w-full bg-surface-card border border-outline-variant rounded-lg p-6 sm:p-gutter-xl text-center flex flex-col items-center gap-gutter-sm shadow-sm"
               >
-                <div class="w-12 h-12 rounded-full bg-accent-soft text-accent-dark flex items-center justify-center" aria-hidden="true">
+                <div class="w-12 h-12 rounded-full bg-accent-soft text-accent-dark border border-accent-border flex items-center justify-center" aria-hidden="true">
                   <span class="material-symbols-outlined">search_off</span>
                 </div>
                 <h3 class="font-headline text-title-lg text-on-surface">Pertanyaan Belum Ditemukan</h3>
                 <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty break-words">
                   Maaf, kami tidak menemukan pertanyaan yang cocok dengan kata kunci
                   &ldquo;<span class="font-semibold text-on-surface break-all" x-text="searchQuery"></span>&rdquo;
-                  pada kategori ini. Silakan ubah kata kunci, tampilkan semua kategori, atau hubungi Helpdesk UJJN.
+                  pada kategori ini. Silakan ubah kata kunci, tampilkan semua kategori, atau hubungi Layanan Bantuan Universitas Jarak Jauh Nusantara.
                 </p>
                 <button
                   type="button"
@@ -1164,19 +1172,19 @@
           </div>
 
           <!-- Box CTA Kontak Bantuan Cepat -->
-          <div class="w-full max-w-full bg-primary text-on-primary rounded-lg lg:rounded-xl p-5 sm:p-gutter-lg lg:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md lg:gap-gutter-lg shadow-sm">
+          <div class="w-full max-w-full bg-primary text-on-primary rounded-lg lg:rounded-xl p-5 sm:p-gutter-lg lg:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md lg:gap-gutter-lg shadow-sm border border-primary-dark">
             <div class="flex flex-col gap-gutter-xs min-w-0">
               <h3 class="font-headline text-title-lg lg:text-headline-sm text-on-primary">Masih butuh bantuan?</h3>
               <p class="font-body text-body-md text-on-primary/90 text-pretty break-words">
-                Tim Helpdesk UJJN siap melayani konsultasi pendaftaran, pembayaran UKT, dan kendala LMS setiap Senin&ndash;Sabtu pukul 08.00&ndash;17.00 WIB.
+                Tim Layanan Bantuan Universitas Jarak Jauh Nusantara siap melayani konsultasi pendaftaran, pembayaran UKT, dan kendala LMS setiap Senin&ndash;Sabtu pukul 08.00&ndash;17.00 WIB.
               </p>
             </div>
             <a
               href="#kontak"
-              class="w-full md:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-surface-card text-primary font-label text-label-lg hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary transition-colors duration-state-change shrink-0"
+              class="w-full md:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-accent-soft text-primary border border-accent-border font-label text-label-lg hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light transition-colors duration-state-change shrink-0"
             >
               <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
-              <span>Hubungi Helpdesk UJJN</span>
+              <span>Hubungi Layanan Bantuan</span>
             </a>
           </div>
         </div>
@@ -1184,28 +1192,27 @@
     </main>
 
     <!-- 9. Footer 4 Kolom -->
-    <footer id="kontak" class="w-full max-w-full bg-on-surface text-on-primary pt-gutter-xl sm:pt-section-sm pb-gutter-xl scroll-mt-20">
+    <footer id="kontak" class="w-full max-w-full bg-primary-deep text-on-primary pt-gutter-xl sm:pt-section-sm pb-gutter-xl scroll-mt-20 border-t-4 border-accent">
       <div class="w-full max-w-[1240px] mx-auto px-4 sm:px-page-margin">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg lg:gap-gutter-xl pb-gutter-xl border-b border-on-primary/15">
-          <!-- Kolom 1: Profil Singkat UJJN -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg lg:gap-gutter-xl pb-gutter-xl border-b border-white/15">
+          <!-- Kolom 1: Profil Singkat Institusi -->
           <div class="flex flex-col gap-gutter-md min-w-0">
             <div class="flex items-center gap-gutter-sm min-w-0">
-              <div class="w-9 h-9 rounded-DEFAULT bg-accent-dark flex items-center justify-center shrink-0" aria-hidden="true">
-                <span class="material-symbols-outlined text-on-accent-dark">school</span>
+              <div class="w-9 h-9 rounded-DEFAULT bg-primary border border-accent-light/40 flex items-center justify-center shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-accent-light">school</span>
               </div>
               <div class="flex flex-col min-w-0">
-                <span class="font-headline text-title-lg text-on-primary leading-tight">UJJN</span>
-                <span class="font-label text-label-sm text-on-primary/70 break-words">Universitas Jarak Jauh Nusantara</span>
+                <span class="font-headline text-title-md text-on-primary leading-tight break-words">Universitas Jarak Jauh Nusantara</span>
               </div>
             </div>
             <p class="font-body text-body-md text-on-primary/80 text-pretty break-words">
-              Universitas Jarak Jauh Nusantara menyelenggarakan pendidikan tinggi berbasis digital yang terakreditasi dan menjangkau seluruh pelosok Indonesia.
+              Menyelenggarakan pendidikan tinggi berbasis digital yang terakreditasi, inklusif, dan menjangkau seluruh pelosok Indonesia.
             </p>
           </div>
 
           <!-- Kolom 2: Navigasi -->
           <div class="flex flex-col gap-gutter-sm min-w-0">
-            <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs">Navigasi</h3>
+            <h3 class="font-headline text-title-md text-accent-light mb-gutter-xs">Navigasi</h3>
             <a href="#beranda" @click="activeNav = 'beranda'" class="font-body text-body-md text-on-primary/80 hover:text-on-primary transition-colors">Beranda</a>
             <a href="#profil" @click="activeNav = 'profil'" class="font-body text-body-md text-on-primary/80 hover:text-on-primary transition-colors">Profil &amp; Sambutan Rektor</a>
             <a href="#visi-misi" @click="activeNav = 'profil'" class="font-body text-body-md text-on-primary/80 hover:text-on-primary transition-colors">Visi &amp; Misi Institusi</a>
@@ -1215,7 +1222,7 @@
 
           <!-- Kolom 3: Tautan Pusat Bantuan -->
           <div class="flex flex-col gap-gutter-sm min-w-0">
-            <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs">Pusat Bantuan</h3>
+            <h3 class="font-headline text-title-md text-accent-light mb-gutter-xs">Pusat Bantuan</h3>
             <a href="#pusat-bantuan" @click="jumpToFaqCategory('pendaftaran')" class="font-body text-body-md text-on-primary/80 hover:text-on-primary transition-colors">Panduan Pendaftaran</a>
             <a href="#pusat-bantuan" @click="jumpToFaqCategory('pembayaran-ukt')" class="font-body text-body-md text-on-primary/80 hover:text-on-primary transition-colors">Informasi Pembayaran UKT</a>
             <a href="#pusat-bantuan" @click="jumpToFaqCategory('perkuliahan-lms')" class="font-body text-body-md text-on-primary/80 hover:text-on-primary transition-colors">Akses Portal LMS</a>
@@ -1224,29 +1231,29 @@
 
           <!-- Kolom 4: Kontak Resmi -->
           <div class="flex flex-col gap-gutter-sm min-w-0">
-            <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs">Kontak Resmi</h3>
+            <h3 class="font-headline text-title-md text-accent-light mb-gutter-xs">Kontak Resmi</h3>
             <p class="font-body text-body-md text-on-primary/80 flex items-start gap-gutter-sm min-w-0">
-              <span class="material-symbols-outlined text-title-md shrink-0 mt-0.5 text-accent" aria-hidden="true">location_on</span>
+              <span class="material-symbols-outlined text-title-md shrink-0 mt-0.5 text-accent-light" aria-hidden="true">location_on</span>
               <span class="break-words min-w-0">Jl. Pendidikan Digital No. 45, Jakarta Selatan 12540</span>
             </p>
             <p class="font-body text-body-md text-on-primary/80 flex items-center gap-gutter-sm min-w-0">
-              <span class="material-symbols-outlined text-title-md shrink-0 text-accent" aria-hidden="true">mail</span>
+              <span class="material-symbols-outlined text-title-md shrink-0 text-accent-light" aria-hidden="true">mail</span>
               <span class="break-all min-w-0">admisi@ujjn.ac.id</span>
             </p>
             <p class="font-body text-body-md text-on-primary/80 flex items-center gap-gutter-sm tabular-nums min-w-0">
-              <span class="material-symbols-outlined text-title-md shrink-0 text-accent" aria-hidden="true">call</span>
+              <span class="material-symbols-outlined text-title-md shrink-0 text-accent-light" aria-hidden="true">call</span>
               <span>(021) 5089-4400</span>
             </p>
             <p class="font-body text-body-md text-on-primary/80 flex items-center gap-gutter-sm min-w-0">
-              <span class="material-symbols-outlined text-title-md shrink-0 text-accent" aria-hidden="true">schedule</span>
+              <span class="material-symbols-outlined text-title-md shrink-0 text-accent-light" aria-hidden="true">schedule</span>
               <span>Senin&ndash;Sabtu, 08.00&ndash;17.00 WIB</span>
             </p>
           </div>
         </div>
 
         <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
-          <p class="font-body text-body-md text-on-primary/70 break-words">
-            &copy; 2026 Universitas Jarak Jauh Nusantara (UJJN). Seluruh hak cipta dilindungi.
+          <p class="font-body text-body-md text-on-primary/75 break-words">
+            &copy; 2026 Universitas Jarak Jauh Nusantara. Seluruh hak cipta dilindungi.
           </p>
           <div class="flex flex-wrap items-center gap-4">
             <span class="font-label text-label-md text-on-primary/70">
@@ -1254,7 +1261,7 @@
             </span>
             <a
               href="{{ route('login') }}"
-              class="inline-flex items-center gap-1 font-label text-label-md text-on-primary/70 hover:text-on-primary underline underline-offset-4 transition-colors"
+              class="inline-flex items-center gap-1 font-label text-label-md text-accent-light hover:text-on-primary underline underline-offset-4 transition-colors"
             >
               <span class="material-symbols-outlined text-[15px]" aria-hidden="true">admin_panel_settings</span>
               <span>Login Admin</span>
@@ -1269,7 +1276,7 @@
       x-cloak
       x-show="detailModal.open"
       x-transition.opacity
-      class="fixed inset-0 z-[70] flex items-center justify-center p-4 bg-on-surface/60 backdrop-blur-sm"
+      class="fixed inset-0 z-[70] flex items-center justify-center p-4 bg-primary-deep/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="detail-modal-title"
@@ -1309,7 +1316,7 @@
       x-cloak
       x-show="admissionModalOpen"
       x-transition.opacity
-      class="fixed inset-0 z-[70] flex items-center justify-center p-4 bg-on-surface/60 backdrop-blur-sm"
+      class="fixed inset-0 z-[70] flex items-center justify-center p-4 bg-primary-deep/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="admission-modal-title"
@@ -1317,7 +1324,7 @@
     >
       <div class="bg-surface-card border border-outline-variant rounded-xl max-w-lg w-full max-h-[85vh] overflow-y-auto p-gutter-lg sm:p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
         <div class="flex items-start justify-between gap-gutter-md">
-          <span class="inline-flex px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-md">
+          <span class="inline-flex px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft border border-accent-border font-label text-label-md">
             Admisi Semester Genap 2026/2027
           </span>
           <button
@@ -1329,12 +1336,12 @@
             <span class="material-symbols-outlined" aria-hidden="true">close</span>
           </button>
         </div>
-        <h3 id="admission-modal-title" class="font-headline text-headline-sm text-on-surface">Alur Pendaftaran Mahasiswa Baru UJJN</h3>
+        <h3 id="admission-modal-title" class="font-headline text-headline-sm text-on-surface">Alur Pendaftaran Mahasiswa Baru</h3>
         <ol class="flex flex-col gap-3 font-body text-body-md text-on-surface-variant list-decimal pl-5">
           <li>Siapkan pindaian KTP, ijazah SMA/SMK/MA sederajat (atau transkrip untuk jalur RPL/alih kredit), dan pas foto resmi.</li>
           <li>Pilih program studi jenjang D3, S1, atau S2 sesuai minat dan rencana karier Anda.</li>
           <li>Lakukan verifikasi berkas secara 100% daring tanpa tes tulis tatap muka dan selesaikan registrasi UKT.</li>
-          <li>Dapatkan Nomor Induk Mahasiswa (NIM) serta akses penuh ke LMS UJJN 24/7.</li>
+          <li>Dapatkan Nomor Induk Mahasiswa (NIM) serta akses penuh ke LMS Universitas Jarak Jauh Nusantara 24/7.</li>
         </ol>
         <div class="pt-gutter-md border-t border-outline-variant flex flex-col sm:flex-row justify-end gap-gutter-sm">
           <a

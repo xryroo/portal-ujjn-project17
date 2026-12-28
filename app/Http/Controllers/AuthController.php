@@ -39,7 +39,7 @@ class AuthController extends Controller
             $request->session()->regenerate();
 
             return redirect()->intended(route('admin.faqs.index'))
-                ->with('success', 'Selamat datang di Panel Admin Portal UJJN.');
+                ->with('success', 'Selamat datang di Panel Admin Universitas Jarak Jauh Nusantara.');
         }
 
         return back()

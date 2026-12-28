@@ -1,58 +1,112 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Portal Institusi Universitas Jarak Jauh Nusantara — Project 17
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Portal web resmi **Universitas Jarak Jauh Nusantara** yang dirancang responsif untuk perangkat mobile (`360 px`) maupun desktop (`1366 px`), dilengkapi modul khusus **Pusat Bantuan: FAQ Berkategori** berbasis database dengan Panel Admin CRUD terautentikasi.
 
-## About Laravel
+## Identitas Proyek
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+- **Institusi:** Universitas Jarak Jauh Nusantara
+- **Nama Mahasiswa:** Muhammad Suryanata
+- **NIM:** C030325088
+- **Nomor Project:** 17 — Universitas Jarak Jauh
+- **Modul Khusus Wajib:** Pusat Bantuan — FAQ Berkategori (`faq_categories` & `faqs`)
+- **Website Live:** https://portal-ujjn-project17.vercel.app
+- **Repositori GitHub:** https://github.com/xryroo/portal-ujjn-project17
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Fitur Utama
 
-## Learning Laravel
+### Halaman Publik (`/`)
+1. **Navbar Fixed-Top & Scroll-Spy:** Navigasi responsif dengan penyorotan menu aktif otomatis saat halaman digulir, drawer mobile interaktif, serta modal informasi pendaftaran mahasiswa baru.
+2. **Hero Section & Statistik Institusi:** Headline keunggulan kuliah daring, 2 tombol CTA, foto editorial, serta 3 kartu statistik (*15.000+ Mahasiswa Aktif*, *12 Program Studi Terakreditasi*, *100% Fleksibel Daring*).
+3. **Sambutan Rektor:** Profil pimpinan, kutipan komitmen pendidikan jarak jauh, dan foto editorial.
+4. **Visi & Misi Institusi:** Kartu Visi bernuansa Marun dan daftar Misi terstruktur.
+5. **Program Studi Unggulan:** 6 program studi lintas jenjang **Diploma (D3)**, **Sarjana (S1)**, dan **Magister (S2)** lengkap dengan status akreditasi.
+6. **Fasilitas Pembelajaran Daring:** 4 fasilitas inti (*LMS Interaktif 24/7*, *Perpustakaan Digital*, *Tutorial Online*, dan *Layanan Konseling Akademik*).
+7. **Berita & Pengumuman Terbaru:** Berita utama + berita tambahan dan panel pengumuman akademik dengan modal tampilan detail.
+8. **Modul Khusus — Pusat Bantuan & FAQ Berkategori:**
+   - Data kategori dan pertanyaan diambil langsung dari database PostgreSQL (`faq_categories` & `faqs`) melalui Laravel ke Alpine.js.
+   - Pencarian real-time berdasarkan kata kunci pertanyaan, jawaban, atau kategori.
+   - Filter kategori dinamis (`Semua`, `Pendaftaran`, `Pembayaran UKT`, `Perkuliahan & LMS`, `Ujian Daring`) lengkap dengan badge jumlah pertanyaan.
+   - Accordion interaktif dengan kotak jawaban berlatar lembut (`#FDF7F8`) dan garis aksen marun di sisi kiri, state kosong ramah, serta CTA Layanan Bantuan.
+9. **Footer 4 Kolom:** Profil singkat institusi, navigasi cepat, tautan filter FAQ langsung, kontak resmi, hak cipta, dan tautan **Login Admin** (`/login`).
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Panel Admin CRUD (`/login` & `/admin`)
+- **Autentikasi Admin:** Halaman login bersih di `/login` dan logout aman (`POST /logout`) menggunakan session & middleware `auth`.
+- **CRUD Kategori FAQ (`/admin/faq-categories`):** Tambah, lihat, edit, atur urutan tampil, aktif/nonaktif kategori, dan hapus kategori.
+- **CRUD Pertanyaan FAQ (`/admin/faqs`):** Tambah, lihat, filter & cari, edit, atur status terbit/draf, atur urutan tampil, dan hapus pertanyaan FAQ. Setiap perubahan langsung tampil pada halaman publik `/`.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## Tech Stack
 
-## Agentic Development
+- **Backend:** Laravel 13 (PHP 8.3+)
+- **Templating & Styling:** Blade, Tailwind CSS (tema Marun & Gading: `#6B1D2F`, `#C9973E`, `#FAF7F2`)
+- **Interaktivitas Frontend:** Alpine.js v3 lokal (`public/assets/js/alpine.min.js`)
+- **Database Produksi:** PostgreSQL (Supabase)
+- **Deployment Serverless:** Vercel (`vercel-php@0.9.0`)
+- **Pengujian Otomatis:** PHPUnit (Feature Tests)
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+---
 
-```bash
-composer require laravel/boost --dev
+## Akun Demo Admin
 
-php artisan boost:install
+Untuk menguji fitur Panel Admin CRUD FAQ pada halaman `/login`:
+
+- **URL Login:** `https://portal-ujjn-project17.vercel.app/login` (atau `/login` di lokal)
+- **Email:** `admin@ujjn.ac.id`
+- **Password:** `password123`
+
+---
+
+## Struktur Folder Utama
+
+```text
+├── api/index.php                       # Entrypoint serverless Vercel PHP
+├── app/
+│   ├── Http/Controllers/
+│   │   ├── PortalController.php        # Controller halaman publik (/)
+│   │   ├── AuthController.php          # Login & logout admin
+│   │   └── Admin/
+│   │       ├── FaqCategoryController.php
+│   │       └── FaqController.php
+│   ├── Models/
+│   │   ├── FaqCategory.php
+│   │   └── Faq.php
+│   └── Providers/AppServiceProvider.php
+├── database/
+│   ├── migrations/                     # Migrasi faq_categories & faqs
+│   └── seeders/DatabaseSeeder.php      # Seeder idempoten admin + 4 kategori + 12 FAQ
+├── design/                             # Hasil ekspor Google Stitch MCP (DESIGN.md, screens, components)
+├── docs/                               # PRD, prompt desain/frontend/backend, revisi desain, & screenshots
+├── public/assets/                      # Aset gambar editorial & alpine.min.js lokal
+├── resources/views/
+│   ├── home.blade.php                  # Halaman publik utama
+│   ├── auth/login.blade.php            # Halaman login admin
+│   └── admin/                          # Layout & view CRUD Kategori FAQ + Pertanyaan FAQ
+├── routes/web.php                      # Routing publik, auth, dan admin
+├── tests/Feature/PortalFaqCrudTest.php # Pengujian fitur PHPUnit
+└── vercel.json                         # Konfigurasi runtime & routing Vercel
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+## Menjalankan Proyek Secara Lokal
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```bash
+# 1. Instal dependensi PHP
+composer install
 
-## Code of Conduct
+# 2. Salin konfigurasi lingkungan dan generate APP_KEY
+cp .env.example .env
+php artisan key:generate
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+# 3. Jalankan migrasi dan seeder (aman dijalankan berulang)
+php artisan migrate --seed
 
-## Security Vulnerabilities
+# 4. Jalankan server lokal
+php artisan serve
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# 5. Jalankan pengujian PHPUnit
+php artisan test
+```

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login Admin — Portal UJJN</title>
+  <title>Login Admin — Universitas Jarak Jauh Nusantara</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,15 +14,21 @@
       theme: {
         extend: {
           colors: {
-            primary: '#1E3A8A',
-            'primary-dark': '#05297A',
-            'primary-container': '#EFF0FF',
-            accent: '#0284C7',
-            'accent-soft': '#E7F2FF',
-            surface: '#F8FAFC',
-            'on-surface': '#0F172A',
-            'on-surface-variant': '#38485D',
-            'outline-variant': '#E1E1EF',
+            primary: '#6B1D2F',
+            'primary-dark': '#4F1322',
+            'primary-deep': '#2B0C14',
+            'primary-container': '#F7ECEF',
+            accent: '#C9973E',
+            'accent-light': '#D4A359',
+            'accent-dark': '#9C7125',
+            'accent-soft': '#FBF5E8',
+            'on-accent-soft': '#6E4E16',
+            'accent-border': '#E8D5B0',
+            surface: '#FAF7F2',
+            'surface-alt': '#F3ECE1',
+            'on-surface': '#1F181A',
+            'on-surface-variant': '#5C5154',
+            'outline-variant': '#E6DDD0',
           },
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', 'sans-serif'],
@@ -46,19 +52,19 @@
     <!-- Brand -->
     <div class="flex flex-col items-center text-center mb-6">
       <a href="{{ route('home') }}" class="flex items-center gap-3 mb-3">
-        <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center shadow-sm" aria-hidden="true">
+        <div class="w-11 h-11 rounded-xl bg-primary border border-accent/40 flex items-center justify-center shadow-sm shrink-0" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M12 3L2 8L12 13L22 8L12 3Z" fill="#FFFFFF"></path>
-            <path d="M5 11.5V16.5C5 18.7 8.1 20.5 12 20.5C15.9 20.5 19 18.7 19 16.5V11.5L12 15L5 11.5Z" fill="#38BDF8"></path>
+            <path d="M5 11.5V16.5C5 18.7 8.1 20.5 12 20.5C15.9 20.5 19 18.7 19 16.5V11.5L12 15L5 11.5Z" fill="#D4A359"></path>
           </svg>
         </div>
         <div class="text-left">
-          <span class="block text-xl font-extrabold text-primary leading-tight">UJJN Admin</span>
-          <span class="block text-xs font-semibold text-on-surface-variant">Universitas Jarak Jauh Nusantara</span>
+          <span class="block text-base sm:text-lg font-extrabold text-primary leading-tight">Universitas Jarak Jauh Nusantara</span>
+          <span class="block text-xs font-semibold text-on-surface-variant">Panel Administrasi Portal</span>
         </div>
       </a>
       <h1 class="text-2xl font-bold text-on-surface">Masuk ke Panel Admin</h1>
-      <p class="text-sm text-on-surface-variant mt-1">Kelola kategori dan pertanyaan Pusat Bantuan (FAQ) Portal UJJN.</p>
+      <p class="text-sm text-on-surface-variant mt-1">Kelola kategori dan pertanyaan Pusat Bantuan (FAQ) Universitas Jarak Jauh Nusantara.</p>
     </div>
 
     <!-- Card Login -->
@@ -98,7 +104,7 @@
             autofocus
             autocomplete="email"
             placeholder="admin@ujjn.ac.id"
-            class="w-full rounded-lg border border-outline-variant px-3.5 py-2.5 text-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-accent/25"
+            class="w-full rounded-lg border border-outline-variant bg-white px-3.5 py-2.5 text-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-accent/30"
           >
         </div>
 
@@ -111,7 +117,7 @@
             required
             autocomplete="current-password"
             placeholder="Masukkan kata sandi"
-            class="w-full rounded-lg border border-outline-variant px-3.5 py-2.5 text-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-accent/25"
+            class="w-full rounded-lg border border-outline-variant bg-white px-3.5 py-2.5 text-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-accent/30"
           >
         </div>
 
@@ -130,7 +136,7 @@
 
         <button
           type="submit"
-          class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-white hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 transition-colors"
+          class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-white hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 transition-colors shadow-sm"
         >
           <span class="material-symbols-outlined text-lg">login</span>
           <span>Masuk ke Panel Admin</span>
@@ -138,9 +144,9 @@
       </form>
 
       <!-- Info Akun Demo untuk Pengujian -->
-      <div class="mt-6 rounded-xl bg-accent-soft/70 border border-accent/25 p-4 text-xs text-on-surface-variant">
+      <div class="mt-6 rounded-xl bg-accent-soft border border-accent-border p-4 text-xs text-on-surface-variant">
         <p class="font-bold text-primary flex items-center gap-1.5 mb-1.5">
-          <span class="material-symbols-outlined text-base">info</span>
+          <span class="material-symbols-outlined text-base text-accent-dark">info</span>
           <span>Akun Demo Admin (Pengujian)</span>
         </p>
         <p>Email: <code class="font-semibold text-on-surface">admin@ujjn.ac.id</code></p>
@@ -152,10 +158,10 @@
     <div class="mt-5 text-center">
       <a
         href="{{ route('home') }}"
-        class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-accent transition-colors"
+        class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-accent-dark transition-colors"
       >
         <span class="material-symbols-outlined text-lg">arrow_back</span>
-        <span>Kembali ke Halaman Publik Portal UJJN</span>
+        <span>Kembali ke Halaman Publik Universitas Jarak Jauh Nusantara</span>
       </a>
     </div>
   </div>

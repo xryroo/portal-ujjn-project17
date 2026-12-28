@@ -32,3 +32,17 @@
   > 3. Pastikan seluruh elemen dan teks pada kedua layar tetap dalam Bahasa Indonesia yang konsisten tanpa ada bagian yang terpotong di tepi layar.
 - **Perubahan yang Diterapkan:** Padding horizontal mobile konsisten 16 px dengan area sentuh tombol kategori minimal 44 px, navbar mobile rapi dengan ikon hamburger, jarak antar-section desktop lebih lega, serta badge jenjang prodi dan tanggal pengumuman lebih tegas.
 - **Bukti SS:** `docs/screenshots/05-stitch-revisi-2.png`
+
+## Revisi 3 — Revisi Tema Visual Marun & Gading, Pembaruan 3 Foto Editorial, & Penulisan Nama Lengkap Institusi
+
+- **Alasan Revisi:** Palet biru standar (`#1E3A8A` / `#0284C7`) pada iterasi awal dinilai masih terasa generik/pasaran untuk portal institusi pendidikan tinggi. Revisi ini dilakukan guna membangun identitas visual akademis yang lebih prestisius, hangat, dan berwibawa, menyelaraskan 3 foto editorial terbaru pada portal, serta menyeragamkan penulisan nama lengkap **Universitas Jarak Jauh Nusantara** tanpa bergantung pada singkatan pada judul dan label tampilan utama.
+- **Perubahan yang Diterapkan:**
+  1. **Palet Warna Marun & Gading (Akademis & Prestisius):**
+     - Primary Marun `#6B1D2F` (hover/dark `#4F1322`, footer/header gelap `#2B0C14`)
+     - Aksen Emas Lembut `#C9973E` / `#D4A359` (badge/highlight `#FBF5E8`, border aksen `#E8D5B0`)
+     - Latar Putih Gading `#FAF7F2` (section selang-seling `#F3ECE1`, kartu `#FFFFFF` dengan border hangat `#E6DDD0`)
+     - Teks utama `#1F181A` dan teks sekunder `#5C5154`
+  2. **Penguatan Visual Modul Pusat Bantuan (FAQ Berkategori):** Tab kategori aktif menggunakan Marun `#6B1D2F` dengan teks putih, kotak jawaban accordion terbuka berlatar `#FDF7F8` dengan garis aksen marun di sisi kiri (`#6B1D2F`), serta badge kategori bernuansa emas lembut (`#FBF5E8` / `#E8D5B0`).
+  3. **Pembaruan 3 Foto Editorial:** Mempertahankan dan menampilkan 3 foto lokal terbaru pada `public/assets/images/` (`hero-mahasiswa.jpg`, `rektor-ujjn.jpg`, `berita-seminar.jpg`) dengan bingkai border hangat yang serasi.
+  4. **Penulisan Nama Lengkap Institusi:** Mengganti seluruh singkatan "UJJN" pada `<title>`, brand/logo navbar, heading utama, footer, halaman `/login`, dan Panel Admin menjadi **"Universitas Jarak Jauh Nusantara"** dengan pengaturan tipografi responsif agar tetap rapi dan tidak terpotong pada viewport 1366 px maupun 360 px.
+  5. **Konsistensi End-to-End:** Menerapkan tema Marun & Gading yang sama secara konsisten di halaman publik (`/`), halaman login (`/login`), dan seluruh Panel Admin CRUD (`/admin/faqs` dan `/admin/faq-categories`).
