@@ -33,3 +33,20 @@ Bangun halaman publik utama portal **Universitas Jarak Jauh Nusantara (UJJN)** p
    - Daftar pertanyaan berbentuk **accordion** (klik untuk buka/tutup, dengan 1 pertanyaan terbuka secara default dan kotak jawaban berlatar `#EFF6FF` + garis aksen biru di kiri).
    - Pesan ramah jika hasil pencarian kosong + kartu CTA "Masih butuh bantuan? Hubungi Helpdesk UJJN" di bawah daftar FAQ.
 6. **Konten:** Seluruh teks menggunakan Bahasa Indonesia yang natural dan realistis (tanpa Lorem Ipsum), tidak ada gambar rusak (gunakan gambar/SVG bersih), dan tidak ada API key atau rahasia apa pun.
+
+## Riwayat Prompt Perbaikan (Perbaikan Kesalahan Agen)
+
+### Perbaikan 1 — Aktivasi Modal, Indikator Navbar & Bug Rendering Alpine.js
+
+- **Masalah Ditemukan:** Saat diuji di browser Edge, kartu Program Studi, Fasilitas, kategori FAQ, dan daftar pertanyaan FAQ kosong; tombol "Daftar Sekarang" & "Baca Selengkapnya" belum memunculkan aksi; serta menu aktif Navbar tertinggal di Beranda.
+- **Tindakan & Prompt:** Meminta agen memperbaiki loop `x-for` Alpine.js, menambahkan modal pop-up pendaftaran calon mahasiswa baru, modal detail berita, tombol Helpdesk, serta memperbaiki breakpoint menu Navbar agar tampil di 1366 px.
+
+### Perbaikan 2 — Solusi Blokir CDN Alpine.js di Edge & Overflow Mobile 360 px
+
+- **Masalah Ditemukan:** Dari DevTools Console ditemukan error `net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin` karena Edge Tracking Prevention memblokir CDN `jsdelivr.net` untuk Alpine.js, serta ditemukan _horizontal overflow_ (elemen terpotong ke kanan) pada lebar 360 px.
+- **Tindakan & Prompt:** Meminta agen mengunduh Alpine.js v3 secara lokal ke `assets/js/alpine.min.js` lalu memuatnya lewat `<script defer src="./assets/js/alpine.min.js"></script>`, serta merapikan kontainer mobile (`px-4`, `max-w-full`, `min-w-0`) agar pas di 360 px.
+
+### Perbaikan 3 — Navbar Fixed saat Scroll, Hapus Class Aktif Ganda & Scroll-Spy
+
+- **Masalah Ditemukan:** Penggunaan `overflow-x-hidden` mematikan `position: sticky` sehingga Navbar ikut tergulung ke atas; link Beranda masih menyimpan class aktif statis sehingga 2 menu aktif bersamaan; dan indikator Navbar belum otomatis mengikuti posisi scroll.
+- **Tindakan & Prompt:** Meminta agen mengganti `overflow-x-hidden` ke `overflow-x: clip`, mengubah `<header>` menjadi `fixed top-0 inset-x-0 z-50` dengan `pt-16 lg:pt-20` pada `<main>`, menghapus class aktif statis pada Beranda agar sepenuhnya dikontrol `:class` Alpine.js, serta menambahkan method `init()` scroll-spy pada `ujjnPortal()`.
