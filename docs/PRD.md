@@ -21,10 +21,10 @@ Membangun portal web resmi Universitas Jarak Jauh Nusantara (UJJN) yang informat
 6. **Program Studi:** Daftar program studi jarak jauh (jenjang D3/S1/S2 dan deskripsi singkat).
 7. **Fasilitas Pembelajaran Daring:** LMS 24/7, perpustakaan digital, tutorial online, dan layanan bimbingan akademik.
 8. **Modul Khusus — Pusat Bantuan (FAQ Berkategori):**
-   - Kolom pencarian pertanyaan secara langsung.
-   - Tab/filter kategori FAQ (Semua, Pendaftaran, Pembayaran UKT, Perkuliahan & LMS, Ujian Daring).
-   - Daftar pertanyaan berbentuk accordion (klik untuk buka/tutup jawaban).
-   - Informasi kontak bantuan lanjutan jika jawaban belum ditemukan.
+    - Kolom pencarian pertanyaan secara langsung.
+    - Tab/filter kategori FAQ (Semua, Pendaftaran, Pembayaran UKT, Perkuliahan & LMS, Ujian Daring).
+    - Daftar pertanyaan berbentuk accordion (klik untuk buka/tutup jawaban).
+    - Informasi kontak bantuan lanjutan jika jawaban belum ditemukan.
 9. **Footer:** Profil singkat UJJN, tautan cepat, kontak resmi, alamat, dan hak cipta.
 
 ## 3. Fitur Admin (Akses Terbatas)
